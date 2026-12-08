@@ -123,6 +123,17 @@ At the start of a task, answer two questions out loud: is the change local? is a
 - A claim a decision rests on names its evidence: a command, a file and line, or that it is inferred.
 - Promise no notification that cannot be subscribed to.
 
+### Design
+
+- A cross-cutting concern, for example serialization, authorization or versioning, is solved once,
+  where every caller passes, never remembered per type, endpoint or call site.
+- A boundary nothing outside the repository crosses, such as an unpublished package, is no argument
+  for or against a design.
+- A change is weighed, in this order, against: its spec, brief or change doc, or with none the ask
+  as stated, each criterion met; simplicity, no simpler shape meets them; consistency, it follows
+  the code beside it; no surprises, nothing a reader of the change doc would not expect; no YAGNI,
+  nothing a criterion does not need. A departure from any is a stated deviation.
+
 ### Never
 
 - Push to or commit on the default branch.
