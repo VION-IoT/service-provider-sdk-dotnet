@@ -55,7 +55,8 @@ namespace Vion.ServiceProvider.Sdk.RegistrationFlow
         // gets no span on either side, while the commands that change the state (property set, the hardware set topics) stay traced.
         private static readonly string[] UntracedTopics =
         [
-            Topics.PropertyState, Topics.MeasuringPointState, Topics.ComponentHealth, Topics.DiState, Topics.DoState, Topics.AiState, Topics.AoState, Topics.ModbusGet,
+            Topics.PropertyState, Topics.MeasuringPointState, Topics.ComponentHealth, Topics.DiState, Topics.DoState, Topics.AiState, Topics.TiState, Topics.AoState,
+            Topics.ModbusGet,
         ];
 
         private static readonly ObjectPool<MqttApplicationMessage> MessagePool = new(static () => new MqttApplicationMessage
