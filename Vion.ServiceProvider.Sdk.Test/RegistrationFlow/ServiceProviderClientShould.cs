@@ -35,6 +35,7 @@ namespace Vion.ServiceProvider.Sdk.Test.RegistrationFlow
         [DataRow(Topics.DiState)]
         [DataRow(Topics.DoState)]
         [DataRow(Topics.AiState)]
+        [DataRow(Topics.TiState)]
         [DataRow(Topics.AoState)]
         [DataRow(Topics.ModbusGet)]
         [TestMethod]
